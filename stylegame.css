@@ -1,0 +1,95 @@
+*{
+    border: none;
+    padding: none;
+}
+
+body {
+    text-align: center;
+    background-color: #D7CEB2;
+      
+}
+
+#container{
+    height: 70vh;
+    background-color: #A59E8C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 1rem 2rem 2rem #302f2c ;
+    margin: 3vh 0vh 8vh 0vh;
+    z-index: 1;
+    margin-top: 0%;
+    position: sticky;
+
+}
+#game{
+    height: 60vmin;
+    width: 60vmin;
+    background-color: #66635B;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap ;
+    gap: 1.5vmin;
+    box-shadow: 1rem 2rem 2rem #302f2c ;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    color: #4C5760;
+    font-size: 5vmin;
+    font-weight: 700;
+    background-color: #d3e7eb;
+    border-radius: 4vmin;
+    box-shadow: 0rem 1.5rem 1rem ;
+}
+#reset {
+    padding: 5vmin;
+    border-radius: 4vmin;
+    box-shadow: 1rem 2rem 2rem ;
+    background-color: #4C5760;
+    color: azure;
+    font-weight: 700;
+    font-style: italic;
+    margin-top: 0%;
+}
+
+.winmessage{
+    height: 60vh;
+    background-color: #06220c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20vh 0vh 20vh 0vh;
+    align-self: center;
+    z-index: 2;
+    display: grid;
+
+}
+#win{
+    height: 15vmin;
+    width: 100%;
+    font-size: 7vh;
+    color: hsl(214, 30%, 95%) ;
+    gap: 2vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+#strt{
+    padding: 2.5vmin;
+    border-radius: 4vmin;
+    box-shadow: 1rem 1rem 1rem rgb(33, 32, 32) ;
+    background-color: #4C5760;
+    color: azure;
+    font-weight: 700;
+    font-style: italic;
+    margin-bottom: 10%;
+
+}
+.hid {
+    display: none;
+}
